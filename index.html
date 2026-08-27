@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8f4ef" />
+  <meta name="description" content="Bahar Beauty Company için hazırlanmış premium demo web sitesi. Online randevu, boş saat takvimi, üyelik, uzman kadro, bakım paketleri ve güzellik salonu deneyimini güçlendiren modern dijital yapı." />
+  <title>Bahar Beauty Company | Premium Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="intro-screen" id="introScreen" aria-hidden="true">
+    <div class="intro-orb orb-a"></div>
+    <div class="intro-orb orb-b"></div>
+    <div class="intro-inner">
+      <img src="assets/bahar-logo.png" alt="Bahar Beauty Company" />
+      <div>
+        <strong>BAHAR BEAUTY COMPANY</strong>
+        <span>PREMIUM BEAUTY · WELLNESS · APPOINTMENT EXPERIENCE</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="progress-bar"><span id="pageProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Bahar ana sayfa">
+        <img src="assets/bahar-logo.png" alt="Bahar logo" class="brand-logo" />
+        <div class="brand-copy">
+          <strong>BAHAR</strong>
+          <small>BEAUTY COMPANY</small>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#services">Hizmetler</a>
+        <a href="#booking">Online Randevu</a>
+        <a href="#signature">Paketler</a>
+        <a href="#team">Uzman Kadro</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="ghost-btn" href="tel:05461473303">Ara</a>
+        <a class="primary-btn" href="#booking">Randevu Al</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#services">Hizmetler</a>
+      <a href="#booking">Online Randevu</a>
+      <a href="#signature">Paketler</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#team">Uzman Kadro</a>
+      <a href="#contact">İletişim</a>
+      <a class="primary-btn full" href="https://wa.me/905461473303" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://images.pexels.com/photos/3993448/pexels-photo-3993448.jpeg?auto=compress&cs=tinysrgb&w=1800');"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/7755520/pexels-photo-7755520.jpeg?auto=compress&cs=tinysrgb&w=1800');"></div>
+        <div class="hero-slide" style="background-image:url('https://images.pexels.com/photos/7755656/pexels-photo-7755656.jpeg?auto=compress&cs=tinysrgb&w=1800');"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+      <div class="hero-lines"></div>
+
+      <div class="shell hero-layout">
+        <div class="hero-copy reveal visible">
+          <span class="eyebrow">Beşiktaş · Premium güzellik ve bakım deneyimi</span>
+          <h1>Bakımı, estetiği ve <em>randevu kolaylığını</em> daha üst seviyeye taşıyan dijital salon deneyimi.</h1>
+          <p>Bahar Beauty Company için hazırlanan bu demo; modern güzellik salonu beklentilerini karşılayan güçlü bir web deneyimi sunar. Müşteri boş saatleri görebilir, uygun uzmanı seçebilir, randevusunu planlayabilir ve markanın premium dünyasını gerçek görsellerle keşfedebilir.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#booking">Boş Saatleri Gör</a>
+            <a class="ghost-btn" href="#services">Hizmetleri İncele</a>
+          </div>
+
+          <div class="hero-metrics">
+            <article><strong data-count="18">0</strong><span>Uzman hizmet başlığı</span></article>
+            <article><strong data-count="305">0</strong><span>Google değerlendirmesi</span></article>
+            <article><strong data-count="24">0</strong><span>Günlük randevu slotu</span></article>
+            <article><strong data-count="4.7">0</strong><span>Google puanı</span></article>
+          </div>
+        </div>
+
+        <div class="hero-side reveal visible delay-1">
+          <article class="floating-card booking-glance">
+            <div class="card-topline">Canlı Randevu Özeti</div>
+            <div class="glance-head">
+              <strong>Bugün Uygun Saatler</strong>
+              <small>Demo planlama görünümü</small>
+            </div>
+            <div class="glance-list">
+              <article><span>Saç Tasarım</span><strong>10:30 · Uygun</strong></article>
+              <article><span>Cilt Bakımı</span><strong>12:00 · Dolu</strong></article>
+              <article><span>Profesyonel Makyaj</span><strong>15:30 · Uygun</strong></article>
+              <article><span>Protez Tırnak</span><strong>18:00 · Uygun</strong></article>
+            </div>
+            <a class="primary-btn full" href="#booking">Randevu Oluştur</a>
+          </article>
+
+          <article class="floating-card trust-card">
+            <div class="trust-top">
+              <span class="eyebrow soft">Salon Gücü</span>
+              <strong>Premium marka sunumu, güçlü randevu akışı ve müşteri deneyimi</strong>
+            </div>
+            <div class="trust-grid">
+              <article><span>WhatsApp</span><strong>Hızlı teyit</strong></article>
+              <article><span>Sadakat</span><strong>Beauty Club</strong></article>
+              <article><span>Hediye</span><strong>Gift card</strong></article>
+              <article><span>Hatırlatma</span><strong>Otomatik akış</strong></article>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="shell hero-bottom reveal visible delay-2">
+        <div class="hero-marquee">
+          <div class="marquee-track">
+            <span>ONLINE RANDEVU</span>
+            <span>UZMAN SEÇİMİ</span>
+            <span>BOŞ SAAT TAKVİMİ</span>
+            <span>WHATSAPP TEYİDİ</span>
+            <span>PREMIUM BAKIM PAKETLERİ</span>
+            <span>BEAUTY CLUB</span>
+            <span>ONLINE RANDEVU</span>
+            <span>UZMAN SEÇİMİ</span>
+            <span>BOŞ SAAT TAKVİMİ</span>
+            <span>WHATSAPP TEYİDİ</span>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button type="button" class="nav-circle" id="heroPrev" aria-label="Önceki">‹</button>
+          <div class="hero-dots" id="heroDots"></div>
+          <button type="button" class="nav-circle" id="heroNext" aria-label="Sonraki">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ribbon-section">
+      <div class="shell ribbon-grid reveal">
+        <article><small>ADRES</small><strong>Muradiye, Nüzhetiye Cd. No:21, 34330 Beşiktaş / İstanbul</strong></article>
+        <article><small>TELEFON</small><strong><a href="tel:05461473303">0546 147 33 03</a></strong></article>
+        <article><small>ÇALIŞMA DÜZENİ</small><strong>Pazartesi - Cumartesi · 10:00 - 20:00</strong></article>
+        <article><small>GOOGLE PUANI</small><strong>4.7 · 305 değerlendirme</strong></article>
+      </div>
+    </section>
+
+    <section class="section features-section">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Marka Deneyimi</span>
+            <h2>Güzellik salonu sektörüne özel düşünülmüş <em>gerçek ihtiyaç odaklı</em> dijital modüller.</h2>
+          </div>
+        </div>
+        <div class="feature-cards">
+          <article class="feature-card reveal"><div class="feature-icon">01</div><h3>Online Randevu & Boş Saat Takvimi</h3><p>Müşteri, uygun saatleri anlık görür; hizmet ve uzman seçerek doğrudan talep bırakır.</p></article>
+          <article class="feature-card reveal delay-1"><div class="feature-icon">02</div><h3>Uzman Seçimi & Hizmet Süresi</h3><p>Her işlem için uygun uzman ve işlem süresi sunulur. Böylece takvim daha profesyonel işler.</p></article>
+          <article class="feature-card reveal delay-2"><div class="feature-icon">03</div><h3>Beauty Club & Sadakat</h3><p>Düzenli müşteriler için üyelik, paket ve avantaj alanları markaya kurumsal derinlik katar.</p></article>
+          <article class="feature-card reveal delay-3"><div class="feature-icon">04</div><h3>Galeri, Paketler ve Güven</h3><p>Gerçek görseller, bakım paketleri ve uzman ekip bölümü; markanın premium algısını yükseltir.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="shell services-layout">
+        <div class="services-copy reveal">
+          <span class="eyebrow dark">Hizmet Menüsü</span>
+          <h2>Saç, bakım ve güzellik hizmetlerini estetik ve sade bir dil ile <em>tek vitrine</em> taşıyan yapı.</h2>
+          <p>Salon web sitelerinde en önemli konulardan biri; hizmetlerin karmaşık değil, kolay anlaşılır sunulmasıdır. Bu demo; kategori filtreleri, işlem kartları ve premium içerik dilini bir arada sunar.</p>
+          <div class="service-filters" id="serviceFilters"></div>
+        </div>
+        <div class="service-grid" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="shell booking-layout">
+        <div class="booking-copy reveal">
+          <span class="eyebrow dark">Online Randevu</span>
+          <h2>Müşteri, boş saatleri görsün; uygun uzmanı seçsin ve <em>kendi randevusunu</em> oluştursun.</h2>
+          <p>Bu yapı; modern güzellik salonu sitesinde olması gereken en kritik modüllerden biridir. Ziyaretçi hizmeti seçer, uzmana karar verir, boş saatleri görür ve hızlıca talep bırakır. No-show oranını azaltmak için WhatsApp teyidi ve hatırlatma mantığı da desteklenir.</p>
+          <div class="booking-points">
+            <span>Boş / dolu saat görünümü</span>
+            <span>Uzman seçimi</span>
+            <span>Hizmet bazlı planlama</span>
+            <span>WhatsApp teyidi</span>
+            <span>Takip edilebilir müşteri notu</span>
+          </div>
+        </div>
+
+        <div class="booking-panel reveal delay-1">
+          <div class="booking-toolbar">
+            <label>
+              <span>Hizmet</span>
+              <select id="serviceSelect"></select>
+            </label>
+            <label>
+              <span>Uzman</span>
+              <select id="expertSelect"></select>
+            </label>
+          </div>
+
+          <div class="date-strip" id="dateStrip"></div>
+
+          <div class="availability-head">
+            <strong>Uygun Saatler</strong>
+            <small><span class="legend available"></span> Uygun <span class="legend booked"></span> Dolu <span class="legend selected"></span> Seçili</small>
+          </div>
+          <div class="slot-grid" id="slotGrid"></div>
+
+          <div class="booking-status-cards">
+            <article><small>Bugün Doluluk</small><strong id="occupancyRate">%68</strong></article>
+            <article><small>En Yoğun Saat</small><strong id="peakHour">12:00</strong></article>
+            <article><small>Bugün Uygun Slot</small><strong id="availableCount">9</strong></article>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-topline">Randevu Talebi</div>
+            <div class="form-summary" id="bookingSummary">Lütfen hizmet, uzman ve uygun bir saat seçin.</div>
+            <div class="form-grid">
+              <label><span>Ad Soyad</span><input type="text" name="name" required autocomplete="name" placeholder="Adınız Soyadınız"></label>
+              <label><span>Telefon</span><input type="tel" name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+              <label><span>İşlem Notu</span><textarea name="note" rows="4" placeholder="Varsa notunuzu ekleyin"></textarea></label>
+            </div>
+            <div class="booking-actions">
+              <button type="button" class="ghost-btn" id="resetBooking">Temizle</button>
+              <button type="submit" class="primary-btn">Randevu Oluştur</button>
+            </div>
+          </form>
+          <div class="booking-success" id="bookingSuccess" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section signature-section" id="signature">
+      <div class="shell signature-layout">
+        <div class="signature-sticky reveal">
+          <span class="eyebrow dark">Signature Deneyimler</span>
+          <h2>Büyük ölçekli bir salon için öne çıkan <em>paket ve üyelik</em> alanları.</h2>
+          <p>Güzellik sektöründe gelir artışı yalnızca tekil hizmetlerle değil; paketler, üyelik sistemi, düzenli müşteri programları ve hediye kartı akışlarıyla güçlenir. Bu demo o yapıyı da gösterir.</p>
+        </div>
+        <div class="signature-content">
+          <div class="package-grid" id="packageGrid"></div>
+          <div class="club-grid reveal delay-1">
+            <article class="club-card large">
+              <small>BAHAR BEAUTY CLUB</small>
+              <h3>Sadakat programı ile düzenli müşteriyi markaya daha güçlü bağlayan yapı.</h3>
+              <p>Puan biriktirme, periyodik bakım hatırlatma, özel kampanya ve öncelikli randevu erişimi gibi avantajlar premium marka algısını güçlendirir.</p>
+              <div class="club-points"><span>Puan sistemi</span><span>Öncelikli takvim</span><span>Özel kampanyalar</span><span>Kişiselleştirilmiş öneriler</span></div>
+            </article>
+            <article class="club-card gift">
+              <small>GIFT CARD</small>
+              <h3>Hediye kartı modülü</h3>
+              <p>Doğum günü, özel gün veya kurumsal hediye senaryoları için dijital hediye kartı alanı.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compare-section">
+      <div class="shell compare-layout">
+        <div class="compare-copy reveal">
+          <span class="eyebrow dark">Görsel Deneyim</span>
+          <h2>Bakım ve dönüşüm etkisini anlatmak için <em>öncesi / sonrası</em> sunum alanı.</h2>
+          <p>Güzellik sektöründe güven oluşturan en güçlü unsurlardan biri görsel sonuç hissidir. Bu nedenle web deneyimine kontrollü bir karşılaştırma modülü eklendi.</p>
+        </div>
+        <div class="compare-card reveal delay-1">
+          <div class="compare-frame" id="compareFrame">
+            <img src="https://images.pexels.com/photos/3993321/pexels-photo-3993321.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Bakım sonrası görünüm" class="compare-after">
+            <div class="compare-before-wrap" id="compareBeforeWrap">
+              <img src="https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Bakım öncesi görünüm" class="compare-before">
+            </div>
+            <div class="compare-line" id="compareLine"></div>
+            <div class="compare-badges"><span>ÖNCE</span><span>SONRA</span></div>
+          </div>
+          <input type="range" min="20" max="80" value="52" id="compareRange" class="compare-range" aria-label="Öncesi sonrası karşılaştırma">
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Galeri</span>
+            <h2>Gerçek, estetik ve sektöre uygun görsellerle oluşturulmuş <em>premium vitrin.</em></h2>
+          </div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow dark">Uzman Kadro</span>
+            <h2>Salon güvenini yükselten, gerçek görsellerle desteklenen <em>temsilî profesyonel ekip.</em></h2>
+          </div>
+        </div>
+        <div class="team-grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <section class="section testimonial-section">
+      <div class="shell testimonials-wrap reveal">
+        <div class="testimonial-copy">
+          <span class="eyebrow dark">Müşteri Deneyimi</span>
+          <h2>Kısa ama etkili yorumlarla desteklenen <em>güven algısı.</em></h2>
+        </div>
+        <div class="testimonial-shell">
+          <button type="button" class="nav-circle" id="testimonialPrev" aria-label="Önceki">‹</button>
+          <article class="testimonial-card" id="testimonialCard"></article>
+          <button type="button" class="nav-circle" id="testimonialNext" aria-label="Sonraki">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="shell faq-layout">
+        <div class="faq-copy reveal">
+          <span class="eyebrow dark">Sık Sorulan Sorular</span>
+          <h2>Randevu süreci ve salon deneyimiyle ilgili akla gelen temel sorular için <em>pratik cevaplar.</em></h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="shell contact-layout">
+        <article class="contact-card reveal">
+          <span class="eyebrow dark">İletişim</span>
+          <h2>Bahar Beauty Company ile hızlıca <em>iletişim kurun.</em></h2>
+          <div class="contact-list">
+            <article><small>Adres</small><strong>Muradiye, Nüzhetiye Cd. No:21, 34330 Beşiktaş / İstanbul</strong></article>
+            <article><small>Telefon</small><strong><a href="tel:05461473303">0546 147 33 03</a></strong></article>
+            <article><small>WhatsApp</small><strong><a href="https://wa.me/905461473303" target="_blank" rel="noopener">Hızlı iletişim başlat</a></strong></article>
+            <article><small>Çalışma Saatleri</small><strong>Pazartesi - Cumartesi · 10:00 - 20:00</strong></article>
+          </div>
+        </article>
+
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <div class="form-topline">Hızlı Mesaj</div>
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name" placeholder="Adınız Soyadınız"></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label><span>Konu</span><select name="topic"><option>Randevu Talebi</option><option>Fiyat Bilgisi</option><option>Hizmet Danışmanlığı</option><option>Özel Paketler</option></select></label>
+          <label><span>Mesaj</span><textarea name="message" rows="4" placeholder="Mesajınızı yazın"></textarea></label>
+          <div class="booking-actions">
+            <a class="ghost-btn full" href="https://wa.me/905461473303" target="_blank" rel="noopener">WhatsApp Aç</a>
+            <button class="primary-btn full" type="submit">Mesaj Hazırla</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-row">
+      <div class="footer-brand">
+        <img src="assets/bahar-logo.png" alt="Bahar logo" class="footer-logo">
+        <div>
+          <strong>BAHAR BEAUTY COMPANY</strong>
+          <small>Premium demo web sitesi</small>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Hizmetler</a>
+        <a href="#booking">Randevu</a>
+        <a href="#signature">Paketler</a>
+        <a href="#team">Uzman Kadro</a>
+        <a href="#contact">İletişim</a>
+      </div>
+      <div class="footer-credit">Siteyi yapan şirket <a href="https://vertexa.com.tr" target="_blank" rel="noopener">Vertexa Yazılım</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#booking">Randevu</a>
+    <a href="tel:05461473303">Ara</a>
+    <a href="https://wa.me/905461473303" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
